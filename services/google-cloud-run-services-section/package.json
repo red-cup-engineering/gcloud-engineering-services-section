@@ -1,0 +1,33 @@
+{
+  "name": "@red-cup-engineering/google-cloud-run-services-section",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "Corporation-owned declarations and observations of 561 Group Google Cloud Run resource instances.",
+  "private": false,
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/red-cup-engineering/gcloud-engineering-services-section.git",
+    "directory": "services/google-cloud-run-services-section"
+  },
+  "exports": {
+    ".": "./src/cloud-run-resource-projection.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "content/",
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@red-cup-engineering/gcloud-cloud-run-actuator-service": "1.1.0",
+    "@red-cup-engineering/semiotic-content-address-system": "0.1.9"
+  },
+  "sideEffects": false
+}
