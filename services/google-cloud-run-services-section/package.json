@@ -15,7 +15,7 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "content/",
+    "content/resources/",
     "src/",
     "README.md"
   ],
