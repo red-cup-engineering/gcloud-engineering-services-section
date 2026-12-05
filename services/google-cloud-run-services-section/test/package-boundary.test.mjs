@@ -13,7 +13,7 @@ const expectedFiles = Object.freeze([
   "package.json",
   "src/cloud-run-resource-projection.mjs",
 ]);
-const repositoryDirectory = "services/google-cloud-run-services-section";
+const repositoryDirectory = "lib/emsenn/services/561-group/services/561-group-services-section/services/561-group-engineering-services-section/services/561-group-computer-services-section/services/561-group-computer-machine-services-section/services/561-group-ephemeral-computer-machine-services-section/services/561-group-google-cloud-run-services-section";
 
 function dryPack() {
   const result = spawnSync("npm", ["pack", "--dry-run", "--json", "--ignore-scripts"], {
@@ -28,20 +28,20 @@ function dryPack() {
 
 test("the publishable carrier identifies its exact internal owner and repository location", () => {
   const manifest = JSON.parse(readFileSync(resolve(root, "package.json"), "utf8"));
-  assert.equal(manifest.name, "@red-cup-engineering/google-cloud-run-services-section");
+  assert.equal(manifest.name, "@red-cup-engineering/561-group-google-cloud-run-services-section");
   assert.equal(manifest.version, "0.1.1");
   assert.equal(manifest.private, false);
   assert.equal(manifest.license, "UNLICENSED");
   assert.deepEqual(manifest.repository, {
     type: "git",
-    url: "git+https://github.com/red-cup-engineering/gcloud-engineering-services-section.git",
+    url: "git+https://github.com/emsenn/bare-cedar-fog.git",
     directory: repositoryDirectory,
   });
 });
 
 test("the npm carrier contains exactly the public declarations and projection module", () => {
   const report = dryPack();
-  assert.equal(report.id, "@red-cup-engineering/google-cloud-run-services-section@0.1.1");
+  assert.equal(report.id, "@red-cup-engineering/561-group-google-cloud-run-services-section@0.1.1");
   assert.deepEqual(report.files.map(({ path }) => path).sort(), [...expectedFiles].sort());
 });
 
