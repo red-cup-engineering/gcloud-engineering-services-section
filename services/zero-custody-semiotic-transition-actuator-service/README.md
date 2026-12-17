@@ -11,6 +11,6 @@ The boundary remains separate because that generic carrier is entrusted with a
 Cloud Run deployment capability token, while this actuator is entrusted only
 with a remote KMS signing capability and bounded exchange/payer policy.
 
-Fabricate the package through the semiotic-voxel package registry and
+Fabricate the package through the npm package registry and
 materialize its runtime from an explicitly admitted source catalog.  A pnpm
 workspace link is development convenience only and is not release admission.
